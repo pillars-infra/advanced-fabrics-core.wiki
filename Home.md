@@ -10,7 +10,7 @@ Advanced Fabrics (AdvFab) is an observe-first, provider-neutral network evidence
 - [Dependency map](https://github.com/advanced-fabrics/core/blob/main/docs/DEPENDENCIES.md) — required and optional integrations
 - [Scenario matrix](https://github.com/advanced-fabrics/core/blob/main/docs/SCENARIO-MATRIX.md) — network reality and evidence coverage
 - [Measurement catalog](https://github.com/advanced-fabrics/core/blob/main/docs/osi-measurement-catalog.yaml) — symbols, units, scopes, windows, and uncertainty
-- [Repository consolidation](https://github.com/advanced-fabrics/core/blob/codex/simplify-repository-surface/docs/REPOSITORY-CONSOLIDATION.md) — proposed organization simplification
+- [Repository consolidation](https://github.com/advanced-fabrics/core/blob/main/docs/REPOSITORY-CONSOLIDATION.md) — proposed organization simplification
 
 ## Five-minute installation
 
